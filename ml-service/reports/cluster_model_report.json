@@ -1,0 +1,21 @@
+{
+  "silhouette_score": 0.1102,
+  "cluster_label_map": {
+    "1": "Average",
+    "0": "Good",
+    "2": "Excellent"
+  },
+  "cluster_sizes": {
+    "1": 1475,
+    "0": 1384,
+    "2": 1141
+  },
+  "features": [
+    "cgpa",
+    "resume_score",
+    "projects",
+    "communication_score",
+    "dsa_score",
+    "programming_skills"
+  ]
+}

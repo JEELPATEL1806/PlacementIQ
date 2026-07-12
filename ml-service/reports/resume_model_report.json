@@ -1,0 +1,28 @@
+{
+  "mae": 5.301,
+  "r2_score": 0.3916,
+  "feature_importances": {
+    "resume_length": 0.2642,
+    "technical_skills": 0.1208,
+    "projects": 0.1495,
+    "action_verbs": 0.0525,
+    "achievements": 0.0447,
+    "education": 0.0566,
+    "certifications": 0.0296,
+    "github": 0.1907,
+    "linkedin": 0.0309,
+    "experience_months": 0.0604
+  },
+  "features": [
+    "resume_length",
+    "technical_skills",
+    "projects",
+    "action_verbs",
+    "achievements",
+    "education",
+    "certifications",
+    "github",
+    "linkedin",
+    "experience_months"
+  ]
+}
