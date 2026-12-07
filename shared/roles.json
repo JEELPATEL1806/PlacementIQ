@@ -1,0 +1,111 @@
+{
+  "_format": "Each role has core_skills (ordered by importance), projects, and topics. Topic = [name, stage, [skills covered], weeks, subtopics].",
+  "Machine Learning Engineer": {
+    "core_skills": ["python","machine learning","scikit-learn","pandas","numpy","statistics","deep learning","sql","model deployment","git"],
+    "projects": ["End-to-end ML pipeline: data cleaning to deployed prediction API","Image or text classifier with a full evaluation report","Kaggle-style competition entry with feature engineering"],
+    "topics": [
+      ["Python Fundamentals","Foundations",["python"],2,"syntax, functions, OOP basics, file handling"],
+      ["Git and Collaboration","Foundations",["git"],1,"commits, branches, pull requests"],
+      ["Mathematics for ML","Foundations",["statistics"],3,"linear algebra, probability, statistics, calculus basics"],
+      ["NumPy and Pandas","Data Skills",["numpy","pandas"],2,"arrays, dataframes, groupby, merging"],
+      ["SQL for Data","Data Skills",["sql"],2,"joins, aggregation, window functions"],
+      ["Data Preprocessing and EDA","Data Skills",["data visualization"],2,"missing values, encoding, scaling, plots"],
+      ["Machine Learning Algorithms","Core ML",["machine learning","scikit-learn"],4,"regression, trees, ensembles, clustering"],
+      ["Model Evaluation and Feature Engineering","Core ML",["feature engineering"],2,"cross-validation, metrics, leakage, feature selection"],
+      ["Deep Learning","Advanced ML",["deep learning","pytorch"],4,"neural nets, CNNs, training loops"],
+      ["NLP","Advanced ML",["nlp"],3,"tokenization, embeddings, text classification"],
+      ["Transformers and Generative AI","Advanced ML",["transformers","generative ai","llm"],3,"attention, BERT, prompting, fine-tuning basics"],
+      ["RAG","Advanced ML",["rag"],2,"chunking, vector search, grounded prompts"],
+      ["Model Deployment","Deployment",["model deployment","docker","flask"],3,"REST serving, Docker, monitoring"]
+    ]
+  },
+  "AI Engineer": {
+    "core_skills": ["python","llm","generative ai","rag","transformers","nlp","deep learning","fastapi","docker","git"],
+    "projects": ["RAG chatbot over your own documents","LLM-powered API with evaluation and guardrails","Semantic search engine using embeddings and a vector index"],
+    "topics": [
+      ["Python Fundamentals","Foundations",["python"],2,"syntax, functions, async basics, packaging"],
+      ["Git and Collaboration","Foundations",["git"],1,"branching, code review"],
+      ["Machine Learning Basics","Foundations",["machine learning"],3,"supervised learning, evaluation"],
+      ["Deep Learning","Core AI",["deep learning","pytorch"],4,"neural nets, optimisation, PyTorch"],
+      ["NLP","Core AI",["nlp"],3,"embeddings, sequence models, text pipelines"],
+      ["Transformers","Core AI",["transformers"],3,"attention, pretrained models, fine-tuning"],
+      ["LLMs and Prompt Engineering","Generative AI",["llm","generative ai"],3,"prompting, tool use, evaluation"],
+      ["RAG","Generative AI",["rag"],3,"chunking, embeddings, retrieval, grounding"],
+      ["APIs with FastAPI","Deployment",["fastapi","rest api"],2,"endpoints, validation, async"],
+      ["Docker and Deployment","Deployment",["docker","model deployment"],2,"containers, cloud deployment, monitoring"]
+    ]
+  },
+  "Data Scientist": {
+    "core_skills": ["python","statistics","pandas","numpy","machine learning","sql","data visualization","scikit-learn","feature engineering","git"],
+    "projects": ["Business-case analysis with a dashboard and written insights","Predictive model with a clear metric and error analysis","A/B test analysis on a public dataset"],
+    "topics": [
+      ["Python Fundamentals","Foundations",["python"],2,"syntax, functions, notebooks"],
+      ["Statistics and Probability","Foundations",["statistics"],4,"distributions, hypothesis tests, regression"],
+      ["NumPy and Pandas","Data Skills",["numpy","pandas"],3,"cleaning, reshaping, aggregation"],
+      ["SQL for Analytics","Data Skills",["sql"],2,"joins, window functions, CTEs"],
+      ["Data Visualization","Data Skills",["data visualization"],2,"matplotlib, seaborn, dashboards"],
+      ["Machine Learning","Modeling",["machine learning","scikit-learn"],4,"regression, classification, clustering"],
+      ["Feature Engineering and Evaluation","Modeling",["feature engineering"],2,"encoding, selection, validation"],
+      ["Storytelling and Communication","Professional",["git"],1,"reports, version control, reproducibility"]
+    ]
+  },
+  "Full Stack Developer": {
+    "core_skills": ["javascript","react","node.js","express.js","mongodb","html","css","rest api","sql","git"],
+    "projects": ["MERN application with authentication and CRUD","Real-time chat or dashboard app","Deployed full-stack app with tests"],
+    "topics": [
+      ["HTML and CSS","Frontend",["html","css"],2,"semantic HTML, flexbox, grid, responsive design"],
+      ["JavaScript","Frontend",["javascript"],4,"ES6, async, DOM, modules"],
+      ["React","Frontend",["react"],4,"components, hooks, routing, state"],
+      ["Git and Collaboration","Tools",["git"],1,"branching, pull requests"],
+      ["Node.js and Express","Backend",["node.js","express.js"],3,"routing, middleware, auth"],
+      ["REST API Design","Backend",["rest api"],2,"resources, status codes, validation"],
+      ["MongoDB","Database",["mongodb","nosql"],2,"documents, indexes, Mongoose"],
+      ["SQL Basics","Database",["sql"],2,"joins, normalisation"],
+      ["Deployment and Docker","Tools",["docker"],2,"containers, cloud hosting"]
+    ]
+  },
+  "Backend Developer": {
+    "core_skills": ["rest api","sql","node.js","data structures","dbms","system design","docker","git","redis","postgresql"],
+    "projects": ["REST API with auth, pagination and tests","URL shortener with caching","Job queue or rate-limited API service"],
+    "topics": [
+      ["Programming and Data Structures","Foundations",["data structures","algorithms"],4,"arrays, hashmaps, trees, complexity"],
+      ["Git and Collaboration","Foundations",["git"],1,"branching, code review"],
+      ["Node.js and Express","Backend",["node.js","express.js"],3,"routing, middleware, error handling"],
+      ["REST API Design","Backend",["rest api"],2,"resources, versioning, validation"],
+      ["SQL and DBMS","Database",["sql","dbms"],3,"joins, normalisation, transactions"],
+      ["PostgreSQL","Database",["postgresql"],2,"indexes, query plans"],
+      ["Caching with Redis","Database",["redis"],1,"cache patterns, expiry"],
+      ["System Design Basics","Advanced",["system design"],3,"scalability, load balancing, queues"],
+      ["Docker","Tools",["docker"],2,"images, compose, deployment"]
+    ]
+  },
+  "Frontend Developer": {
+    "core_skills": ["html","css","javascript","react","typescript","tailwind css","git","rest api","next.js"],
+    "projects": ["Responsive portfolio with accessibility checks","Dashboard consuming a public API","Component library with Storybook-style docs"],
+    "topics": [
+      ["HTML and CSS","Foundations",["html","css"],3,"semantic markup, flexbox, grid, responsive design"],
+      ["JavaScript","Foundations",["javascript"],4,"ES6, async, DOM, modules"],
+      ["Git and Collaboration","Foundations",["git"],1,"branching, pull requests"],
+      ["React","Frameworks",["react"],4,"hooks, routing, state management"],
+      ["TypeScript","Frameworks",["typescript"],2,"types, generics, React with TS"],
+      ["Tailwind CSS","Frameworks",["tailwind css"],1,"utility classes, design systems"],
+      ["Working with APIs","Integration",["rest api"],2,"fetch, error states, caching"],
+      ["Next.js","Frameworks",["next.js"],2,"routing, SSR, deployment"]
+    ]
+  },
+  "DevOps Engineer": {
+    "core_skills": ["linux","git","docker","kubernetes","ci/cd","aws","terraform","bash","python","computer networks"],
+    "projects": ["CI/CD pipeline that tests, builds and deploys a container","Infrastructure as code for a small cloud app","Monitoring dashboard with alerts"],
+    "topics": [
+      ["Linux Fundamentals","Foundations",["linux","bash"],3,"shell, permissions, processes, scripting"],
+      ["Networking Basics","Foundations",["computer networks"],2,"TCP/IP, DNS, HTTP, firewalls"],
+      ["Git and Collaboration","Foundations",["git"],1,"branching strategies"],
+      ["Python Scripting","Foundations",["python"],2,"automation scripts"],
+      ["Docker","Containers",["docker"],3,"images, volumes, networking, compose"],
+      ["CI/CD Pipelines","Automation",["ci/cd"],2,"GitHub Actions or Jenkins pipelines"],
+      ["AWS Fundamentals","Cloud",["aws"],4,"EC2, S3, IAM, VPC"],
+      ["Kubernetes","Containers",["kubernetes"],4,"pods, deployments, services"],
+      ["Terraform","Automation",["terraform"],3,"infrastructure as code, state"]
+    ]
+  }
+}

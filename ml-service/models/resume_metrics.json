@@ -1,0 +1,22 @@
+{
+  "model": "RandomForestRegressor",
+  "data_source": "SYNTHETIC rows labelled by a rubric (not real resumes)",
+  "n_train": 2400,
+  "n_test": 600,
+  "r2": 0.9672,
+  "mae_points": 3.123,
+  "features": [
+    "word_count",
+    "num_sections",
+    "num_skills",
+    "num_skill_categories",
+    "num_projects",
+    "num_experience_entries",
+    "num_certifications",
+    "has_summary",
+    "has_education",
+    "has_skills_section",
+    "num_links",
+    "num_quantified_achievements"
+  ]
+}

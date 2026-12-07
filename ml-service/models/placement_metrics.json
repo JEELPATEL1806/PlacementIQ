@@ -1,0 +1,22 @@
+{
+  "model": "LogisticRegression",
+  "data_file": "placement_students_SYNTHETIC.csv",
+  "data_source": "SYNTHETIC sample data - metrics are NOT evidence about real placements",
+  "n_records": 1500,
+  "n_train": 1200,
+  "n_test": 300,
+  "target": "placed (0/1)",
+  "features": [
+    "cgpa",
+    "backlogs",
+    "num_projects",
+    "num_internships",
+    "num_certifications",
+    "skill_score"
+  ],
+  "accuracy": 0.8,
+  "f1": 0.8125,
+  "precision": 0.7975,
+  "recall": 0.828,
+  "roc_auc": 0.8944
+}

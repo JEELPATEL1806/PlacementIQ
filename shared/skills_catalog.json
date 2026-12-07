@@ -1,0 +1,50 @@
+{
+  "_note": "Single skill catalog shared by the Flask ML service (Python) and the Express backend (Node). Format: category -> skills -> canonical name -> list of aliases.",
+  "ambiguous": ["c", "r"],
+  "families": [
+    ["tensorflow", "pytorch", "keras"],
+    ["mysql", "postgresql", "sqlite", "sql"],
+    ["mongodb", "nosql", "redis", "firebase"],
+    ["react", "angular", "vue", "next.js"],
+    ["aws", "azure", "gcp"],
+    ["django", "flask", "fastapi"],
+    ["node.js", "express.js", "spring boot"],
+    ["java", "c++", "c#", "kotlin"],
+    ["javascript", "typescript"],
+    ["docker", "kubernetes"],
+    ["machine learning", "scikit-learn", "deep learning"],
+    ["llm", "generative ai", "transformers", "rag"]
+  ],
+  "categories": {
+    "programming": {"label": "Programming", "skills": {
+      "python": [], "java": [], "c": ["c programming", "c language"], "c++": ["cpp"], "c#": ["csharp", "c sharp"],
+      "javascript": ["js", "ecmascript"], "typescript": ["ts"], "golang": ["go lang"], "kotlin": [],
+      "r": ["r programming"], "bash": ["shell scripting"]}},
+    "core_cs": {"label": "Core Computer Science", "skills": {
+      "data structures": ["dsa", "data structure", "data structures and algorithms"],
+      "algorithms": ["dsa", "algorithm", "data structures and algorithms"],
+      "object oriented programming": ["oop", "oops", "object-oriented programming", "object oriented"],
+      "operating systems": ["operating system"], "computer networks": ["networking", "computer networking"],
+      "dbms": ["database management systems", "database management system"],
+      "system design": ["low level design", "high level design"], "design patterns": []}},
+    "ml_ai": {"label": "Machine Learning & AI", "skills": {
+      "machine learning": ["ml"], "deep learning": ["neural networks"], "nlp": ["natural language processing"],
+      "computer vision": ["opencv"], "scikit-learn": ["sklearn", "scikit learn"], "tensorflow": [], "pytorch": ["torch"],
+      "keras": [], "pandas": [], "numpy": [], "transformers": ["hugging face", "huggingface", "bert"],
+      "generative ai": ["genai", "gen ai"], "rag": ["retrieval augmented generation", "retrieval-augmented generation"],
+      "llm": ["llms", "large language models"], "statistics": ["probability and statistics"],
+      "data visualization": ["matplotlib", "seaborn", "power bi", "tableau"],
+      "model deployment": ["model serving", "ml deployment"], "mlops": [], "feature engineering": []}},
+    "web": {"label": "Web Development", "skills": {
+      "html": ["html5"], "css": ["css3"], "react": ["reactjs", "react.js"], "angular": ["angularjs"], "vue": ["vuejs", "vue.js"],
+      "node.js": ["nodejs", "node js"], "express.js": ["expressjs"], "django": [], "flask": [], "fastapi": [],
+      "spring boot": ["springboot"], "rest api": ["restful", "restful api", "rest apis"],
+      "tailwind css": ["tailwind"], "next.js": ["nextjs"], "graphql": []}},
+    "database": {"label": "Database Knowledge", "skills": {
+      "sql": ["structured query language"], "mysql": [], "postgresql": ["postgres"], "mongodb": ["mongo"],
+      "redis": [], "sqlite": [], "nosql": [], "firebase": []}},
+    "tools": {"label": "Tools & DevOps", "skills": {
+      "git": ["github", "gitlab"], "docker": [], "kubernetes": ["k8s"], "aws": ["amazon web services"], "azure": [],
+      "gcp": ["google cloud"], "linux": ["ubuntu"], "ci/cd": ["cicd", "ci cd", "jenkins", "github actions"], "terraform": []}}
+  }
+}
