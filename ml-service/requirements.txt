@@ -7,3 +7,4 @@ pdfplumber>=0.11
 faiss-cpu>=1.8
 sentence-transformers>=2.7
 python-dotenv>=1.0
+gunicorn
